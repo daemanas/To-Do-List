@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List App</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <h1><i class="fas fa-check-circle"></i> Task Master</h1>
+        <div class="todo-app">
+            <div class="input-section">
+                <input type="text" id="taskInput" placeholder="What needs to be done?">
+                <button id="addTask"><i class="fas fa-plus"></i> Add</button>
+            </div>
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all"><i class="fas fa-list"></i> All</button>
+                <button class="filter-btn" data-filter="active"><i class="fas fa-spinner"></i> Active</button>
+                <button class="filter-btn" data-filter="completed"><i class="fas fa-check"></i> Completed</button>
+            </div>
+            <ul id="taskList" class="task-list"></ul>
+            <div class="task-stats">
+                <span id="taskCount"><i class="fas fa-tasks"></i> 0 tasks left</span>
+                <button id="clearCompleted"><i class="fas fa-trash-alt"></i> Clear Completed</button>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
